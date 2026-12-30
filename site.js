@@ -86,13 +86,6 @@ document.querySelectorAll("[data-copy]").forEach(button=>button.addEventListener
   if(ok){b.textContent='Citation copied';if(status)status.textContent='Citation copied to clipboard';setTimeout(()=>b.textContent='Copy citation',1800)}
   else{const existing=b.closest('.publication-card').querySelector('.citation-select');if(existing){existing.focus();existing.select();return}const area=document.createElement('textarea');area.className='citation-select';area.setAttribute('aria-label','Citation to copy');area.readOnly=true;area.value=b.dataset.citation;b.closest('.publication-card').append(area);area.focus();area.select();if(status)status.textContent='Citation selected for manual copying'}
  }));
- /* Native submission preserves FormSubmit anti-spam verification. Never send preview data. */
- document.querySelectorAll('[data-contact-form]').forEach(form=>{
-  form.addEventListener('submit',ev=>{
-   const status=form.querySelector('[data-form-status]');if(window.__portfolioPreview||location.hostname==='127.0.0.1'){ev.preventDefault();status.textContent='Preview only — no message was sent.';return}
-   status.textContent='Continuing to secure verification…';
-  });
- });
  /* Subtle motion only when requested by the visitor's system preferences. */
  if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
   const observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){entry.target.classList.add('entered');observer.unobserve(entry.target)}},{threshold:.12});

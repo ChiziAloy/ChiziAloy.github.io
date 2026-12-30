@@ -444,22 +444,8 @@ button,input,select,textarea{font-family:inherit}
 .paper-actions .button{min-height:38px;font-size:12px;padding:8px 12px;color:var(--accent);text-decoration:none}
 .publication-empty{padding:30px 15px;text-align:center;color:var(--body-text)}
 .citation-select{display:block;width:100%;margin-top:10px;background:var(--control);color:var(--heading);border:1px solid var(--border);padding:8px;border-radius:8px;min-height:120px}
-.contact-grid.contact-upgraded{grid-template-columns:minmax(260px,.8fr) minmax(0,1.2fr);gap:44px;align-items:start}
-.contact-information{padding-top:15px;min-width:0}.contact-information .contact-actions{margin-top:27px}.contact-information .contact-email{overflow-wrap:anywhere}
-.contact-form{background:#fff;border:1px solid #d4e5e8;border-radius:19px;padding:29px;color:#183449;box-shadow:0 16px 48px #082b3c39;min-width:0}
-.contact-form h3{font-size:23px;margin:0 0 19px;color:#14364a}
-.contact-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
-.contact-fields label{display:grid;gap:7px;font-size:13px;font-weight:700;min-width:0;color:#214759}
-.contact-fields label.wide{grid-column:1/-1}
-.contact-fields input,.contact-fields select,.contact-fields textarea{width:100%;min-width:0;border:1px solid #cbdde2;border-radius:9px;color:#183449;background:#f7fafb;font-family:inherit;padding:11px 12px;font-size:14px;outline-offset:3px}
-.contact-fields input,.contact-fields select{min-height:44px}
-.contact-fields textarea{resize:vertical;min-height:126px}
-.form-honey{display:none!important}
-.contact-form .form-note{font-size:12px;color:#516b7a;margin:15px 0;line-height:1.6}
-.form-note a{color:#146e65;text-decoration:underline}
-.contact-form .send-message{width:100%;background:#146e65;color:#fff;border-color:#146e65;font-size:14px}
-.contact-form .form-status{font-size:13px;color:#126f65;margin:9px 0 0}
-.contact-form .form-status:empty{display:none}
+.contact-grid.contact-direct{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+.contact-information,.contact-actions{min-width:0}.contact-actions .contact-email{overflow-wrap:anywhere}
 :focus-visible{outline:3px solid #55b8a1;outline-offset:4px}
 .entered{animation:gentle-entry .42s ease both}
 @keyframes gentle-entry{from{transform:translateY(9px);opacity:.82}to{transform:none;opacity:1}}
@@ -493,14 +479,10 @@ html[data-theme=dark] .project-tools button,html[data-theme=dark] .button.second
 html[data-theme=dark] .project-tools button[aria-pressed=true]{background:#23655f;color:white}
 html[data-theme=dark] .research-profile-links .publication-rg{background:#183c3a;border-color:#38695d;color:#b0e5d8}
 html[data-theme=dark] .research-profile-links .publication-scholar{background:#1e354e;border-color:#42617a;color:#c0ddfa}
-html[data-theme=dark] .contact-form{background:var(--panel);border-color:var(--border);color:var(--heading)}
-html[data-theme=dark] .contact-form h3,html[data-theme=dark] .contact-fields label{color:var(--heading)}
-html[data-theme=dark] .contact-fields input,html[data-theme=dark] .contact-fields select,html[data-theme=dark] .contact-fields textarea{background:var(--control);color:var(--heading);border-color:var(--border)}
-html[data-theme=dark] .form-note{color:var(--body-text)}html[data-theme=dark] .form-note a,html[data-theme=dark] .form-status{color:var(--accent)}
 html[data-theme=dark] .cv-toolbar p{color:var(--body-text)}
 @media(max-width:1110px){.main-nav{gap:11px}.nav-wrap{gap:12px}.tech-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.case-layout{grid-template-columns:240px minmax(0,1fr);gap:20px}.workflow{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:920px){.nav-wrap{gap:9px}.main-nav{z-index:20}html[data-theme=dark] .main-nav{background:#102332;border-color:var(--border)}.case-layout{grid-template-columns:1fr}.case-sidebar{position:static}.case-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.case-home{max-width:230px}.case-grid{gap:12px}.contact-grid.contact-upgraded{gap:25px}}
-@media(max-width:760px){.tech-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tech-tile{min-height:98px;padding:11px 6px}.tech-showcase{padding:19px 15px}.publication-toolbar{flex-wrap:wrap;gap:10px}.publication-search{flex-basis:100%}.publication-year{flex:1;width:auto}.contact-grid.contact-upgraded{grid-template-columns:1fr}.contact-information{padding-top:0}.contact-form{padding:22px}.case-grid{grid-template-columns:1fr}.research-intro{padding:35px 0 38px}.case-heading,.case-box{padding:20px}.case-layout{gap:16px}.case-section{padding:24px 0 45px}}
-@media(max-width:510px){.theme-toggle{width:36px;height:36px;font-size:21px}.nav-wrap .brand{font-size:14px!important;min-width:0}.theme-toggle{flex:none}.tech-tile strong{font-size:11px}.tech-mark{width:40px;height:40px}.tech-mark img{width:25px;height:25px}.case-nav{grid-template-columns:1fr}.case-sidebar{padding:16px}.contact-fields{grid-template-columns:1fr}.workflow{grid-template-columns:1fr}.paper-actions .button{padding:8px 9px}.case-link-row .button{width:100%}.pub-count{min-width:90px}.publication-toolbar{padding:13px}}
+@media(max-width:920px){.nav-wrap{gap:9px}.main-nav{z-index:20}html[data-theme=dark] .main-nav{background:#102332;border-color:var(--border)}.case-layout{grid-template-columns:1fr}.case-sidebar{position:static}.case-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.case-home{max-width:230px}.case-grid{gap:12px}.contact-grid.contact-direct{gap:25px}}
+@media(max-width:760px){.tech-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tech-tile{min-height:98px;padding:11px 6px}.tech-showcase{padding:19px 15px}.publication-toolbar{flex-wrap:wrap;gap:10px}.publication-search{flex-basis:100%}.publication-year{flex:1;width:auto}.contact-grid.contact-direct{grid-template-columns:1fr}.case-grid{grid-template-columns:1fr}.research-intro{padding:35px 0 38px}.case-heading,.case-box{padding:20px}.case-layout{gap:16px}.case-section{padding:24px 0 45px}}
+@media(max-width:510px){.theme-toggle{width:36px;height:36px;font-size:21px}.nav-wrap .brand{font-size:14px!important;min-width:0}.theme-toggle{flex:none}.tech-tile strong{font-size:11px}.tech-mark{width:40px;height:40px}.tech-mark img{width:25px;height:25px}.case-nav{grid-template-columns:1fr}.case-sidebar{padding:16px}.workflow{grid-template-columns:1fr}.paper-actions .button{padding:8px 9px}.case-link-row .button{width:100%}.pub-count{min-width:90px}.publication-toolbar{padding:13px}}
 @media(prefers-reduced-motion:reduce){.entered{animation:none!important}.theme-toggle,.tech-tile,.button{transition:none!important;transform:none!important}}
-@media print{.theme-toggle,.contact-form,.case-sidebar,.back-top{display:none!important}html[data-theme=dark] body,html[data-theme=dark] .cv-paper{background:white!important;color:#183449!important}html[data-theme=dark] .cv-paper *,html[data-theme=dark] .cv-paper a{color:#183449!important}.cv-paper{border:0!important}.entered{animation:none!important}}
+@media print{.theme-toggle,.case-sidebar,.back-top{display:none!important}html[data-theme=dark] body,html[data-theme=dark] .cv-paper{background:white!important;color:#183449!important}html[data-theme=dark] .cv-paper *,html[data-theme=dark] .cv-paper a{color:#183449!important}.cv-paper{border:0!important}.entered{animation:none!important}}
